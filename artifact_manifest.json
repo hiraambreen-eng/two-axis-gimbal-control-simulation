@@ -1,0 +1,11 @@
+{
+  "bom.csv": "72c45293415d8ffc872fc75fb50af8cfb505e1fce810264656adb208348ec98f",
+  "design.json": "4cba18d483ed7fb039f1bba8baed37d987dae9bcca98058aa13142be5382a860",
+  "development.json": "df219b30f3c1a43f6e29155e2511934b8a933cbbf74d685392048b46e5a360f9",
+  "frozen.json": "76d8bd7bc364dbc4c8907b2b833b7fb2c1b099c457f74d10cf0e226b9bfed945",
+  "heldout.json": "bff6c5388a4910c97c27010ff68833db88ff20aaa775ed6af5e215715979f691",
+  "mechanical_reference.svg": "99c3b4489fd74b6c7d962aa58e85ac3dbad1b70adfa21642c4ab182e7aaf384e",
+  "T02_control.svg": "2871303f094e8371577cb87bd416a354987cdbff471b0d135f535ba85a923b42",
+  "T03_PD_partial.csv": "2a010adcba64a8d732455a7c62544a823f1959d20bf589971dbbead40f7de36c",
+  "T03_PID_partial.csv": "5f0a6b6eac1a919b89ab54c6fa623e0a726620633a44fcfd5b311ee23762fb69"
+}

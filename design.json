@@ -1,0 +1,15 @@
+{
+  "base": {"size": [70,70,5], "center_z": 2.5, "hole_diameter": 4.5, "hole_xy": [[-27,-27],[-27,27],[27,-27],[27,27]], "shaft_diameter": 8},
+  "platform": {"diameter": 56, "thickness": 5, "center_z": 10.5, "shaft_diameter": 8},
+  "crossmember": {"size": [20,60,5], "center_z": 15.5},
+  "uprights": {"size": [20,5,40], "center_y": 27.5, "center_z": 38, "bore_diameter": 6.2},
+  "camera": {"size": [40,40,30], "mass_kg": 0.12, "shaft_diameter": 6},
+  "pitch_center": [0,0,48],
+  "limits_deg": [90,60],
+  "inertia": [0.0003,0.00007],
+  "damping": [0.0008,0.0003],
+  "torque_limit": [0.06,0.025],
+  "gravity": 9.81,
+  "material_candidate": "Aluminium 6061-T6",
+  "unresolved": ["Bearing and shaft fits", "Fasteners", "Cable routing", "Actuator mounts", "Tolerance stack"]
+}

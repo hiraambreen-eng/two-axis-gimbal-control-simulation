@@ -1,0 +1,2058 @@
+{
+  "PD": [
+    {
+      "wn": 7,
+      "integral": 0,
+      "gains": [
+        [
+          0.0147,
+          0.0029799999999999996,
+          0.0
+        ],
+        [
+          0.00343,
+          0.0005819999999999998,
+          0.0
+        ]
+      ],
+      "score": 2.7236205065773156,
+      "results": [
+        {
+          "case": "D01",
+          "status": "completed",
+          "samples": 1001,
+          "seconds": 0.01607400001375936,
+          "yaw": {
+            "rmse_deg": 3.904598148830507,
+            "mae_deg": 0.7733027407563368,
+            "max_error_deg": 29.999999999999996,
+            "peak_velocity_deg_s": 84.60166089238956,
+            "peak_requested_nm": 0.007696902001294992,
+            "peak_applied_nm": 0.007696902001294992,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": -6.997220299219736e-14,
+            "rise_s": 0.4,
+            "settling_s": 0.67,
+            "overshoot_percent": 0.12424445773950854
+          },
+          "pitch": {
+            "rmse_deg": 0.0,
+            "mae_deg": 0.0,
+            "max_error_deg": 0.0,
+            "peak_velocity_deg_s": 0.0,
+            "peak_requested_nm": 0.0,
+            "peak_applied_nm": 0.0,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": null,
+            "rise_s": null,
+            "settling_s": null,
+            "overshoot_percent": null
+          }
+        },
+        {
+          "case": "D02",
+          "status": "completed",
+          "samples": 1001,
+          "seconds": 0.012609099998371676,
+          "yaw": {
+            "rmse_deg": 0.0,
+            "mae_deg": 0.0,
+            "max_error_deg": 0.0,
+            "peak_velocity_deg_s": 0.0,
+            "peak_requested_nm": 0.0,
+            "peak_applied_nm": 0.0,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": null,
+            "rise_s": null,
+            "settling_s": null,
+            "overshoot_percent": null
+          },
+          "pitch": {
+            "rmse_deg": 3.2569237547242746,
+            "mae_deg": 0.6447846727715782,
+            "max_error_deg": 25.0,
+            "peak_velocity_deg_s": 70.37691515099336,
+            "peak_requested_nm": 0.0014966198335851376,
+            "peak_applied_nm": 0.0014966198335851376,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": -1.5902773407317584e-14,
+            "rise_s": 0.4,
+            "settling_s": 0.66,
+            "overshoot_percent": 0.1446149945913744
+          }
+        },
+        {
+          "case": "D03",
+          "status": "completed",
+          "samples": 1001,
+          "seconds": 0.01334330000099726,
+          "yaw": {
+            "rmse_deg": 0.0,
+            "mae_deg": 0.0,
+            "max_error_deg": 0.0,
+            "peak_velocity_deg_s": 0.0,
+            "peak_requested_nm": 0.0,
+            "peak_applied_nm": 0.0,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": null,
+            "rise_s": null,
+            "settling_s": null,
+            "overshoot_percent": null
+          },
+          "pitch": {
+            "rmse_deg": 36.26246408454801,
+            "mae_deg": 35.940523922787214,
+            "max_error_deg": 47.99334518594659,
+            "peak_velocity_deg_s": 109.82360940988953,
+            "peak_requested_nm": 0.002994089300654163,
+            "peak_applied_nm": 0.002994089300654163,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": 36.57351827299485,
+            "rise_s": null,
+            "settling_s": null,
+            "overshoot_percent": 0
+          }
+        },
+        {
+          "case": "D04",
+          "status": "completed",
+          "samples": 1001,
+          "seconds": 0.013622600003145635,
+          "yaw": {
+            "rmse_deg": 10.799237700155759,
+            "mae_deg": 4.013820189646467,
+            "max_error_deg": 65.0,
+            "peak_velocity_deg_s": 183.30359860017742,
+            "peak_requested_nm": 0.016676621002805817,
+            "peak_applied_nm": 0.016676621002805817,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": 6.284776050571909e-14,
+            "rise_s": 0.4,
+            "settling_s": 4.06,
+            "overshoot_percent": 36.022096847281034
+          },
+          "pitch": {
+            "rmse_deg": 15.303158364342334,
+            "mae_deg": 6.043100330034611,
+            "max_error_deg": 50.18502557693963,
+            "peak_velocity_deg_s": 141.27392358918243,
+            "peak_requested_nm": 0.0030879712975840634,
+            "peak_applied_nm": 0.0030879712975840634,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": -1.1971607821028677e-13,
+            "rise_s": 0.4,
+            "settling_s": 4.19,
+            "overshoot_percent": 0.1814367453508492
+          }
+        }
+      ]
+    },
+    {
+      "wn": 8,
+      "integral": 0,
+      "gains": [
+        [
+          0.0192,
+          0.00352,
+          0.0
+        ],
+        [
+          0.00448,
+          0.0007080000000000001,
+          0.0
+        ]
+      ],
+      "score": 2.2692818536618677,
+      "results": [
+        {
+          "case": "D01",
+          "status": "completed",
+          "samples": 1001,
+          "seconds": 0.012997399986488745,
+          "yaw": {
+            "rmse_deg": 3.653648795236395,
+            "mae_deg": 0.6764725101672872,
+            "max_error_deg": 29.999999999999996,
+            "peak_velocity_deg_s": 97.01446253392977,
+            "peak_requested_nm": 0.010053096491487336,
+            "peak_applied_nm": 0.010053096491487336,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": -5.724998426634331e-14,
+            "rise_s": 0.35,
+            "settling_s": 0.58,
+            "overshoot_percent": 0.1156750320656652
+          },
+          "pitch": {
+            "rmse_deg": 0.0,
+            "mae_deg": 0.0,
+            "max_error_deg": 0.0,
+            "peak_velocity_deg_s": 0.0,
+            "peak_requested_nm": 0.0,
+            "peak_applied_nm": 0.0,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": null,
+            "rise_s": null,
+            "settling_s": null,
+            "overshoot_percent": null
+          }
+        },
+        {
+          "case": "D02",
+          "status": "completed",
+          "samples": 1001,
+          "seconds": 0.013056399999186397,
+          "yaw": {
+            "rmse_deg": 0.0,
+            "mae_deg": 0.0,
+            "max_error_deg": 0.0,
+            "peak_velocity_deg_s": 0.0,
+            "peak_requested_nm": 0.0,
+            "peak_applied_nm": 0.0,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": null,
+            "rise_s": null,
+            "settling_s": null,
+            "overshoot_percent": null
+          },
+          "pitch": {
+            "rmse_deg": 3.047595424900948,
+            "mae_deg": 0.5640375858493968,
+            "max_error_deg": 25.0,
+            "peak_velocity_deg_s": 80.73271170873335,
+            "peak_requested_nm": 0.001954768762233649,
+            "peak_applied_nm": 0.001954768762233649,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": -1.2722218725854067e-14,
+            "rise_s": 0.35,
+            "settling_s": 0.58,
+            "overshoot_percent": 0.135513614476368
+          }
+        },
+        {
+          "case": "D03",
+          "status": "completed",
+          "samples": 1001,
+          "seconds": 0.017749100021319464,
+          "yaw": {
+            "rmse_deg": 0.0,
+            "mae_deg": 0.0,
+            "max_error_deg": 0.0,
+            "peak_velocity_deg_s": 0.0,
+            "peak_requested_nm": 0.0,
+            "peak_applied_nm": 0.0,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": null,
+            "rise_s": null,
+            "settling_s": null,
+            "overshoot_percent": null
+          },
+          "pitch": {
+            "rmse_deg": 29.049375896811085,
+            "mae_deg": 28.79796823055467,
+            "max_error_deg": 41.816844852308016,
+            "peak_velocity_deg_s": 96.74490651926286,
+            "peak_requested_nm": 0.003353887668499222,
+            "peak_applied_nm": 0.003353887668499222,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": 29.1919814501455,
+            "rise_s": null,
+            "settling_s": null,
+            "overshoot_percent": 0
+          }
+        },
+        {
+          "case": "D04",
+          "status": "completed",
+          "samples": 1001,
+          "seconds": 0.014665399998193607,
+          "yaw": {
+            "rmse_deg": 9.475692924869746,
+            "mae_deg": 3.255677351042813,
+            "max_error_deg": 65.0,
+            "peak_velocity_deg_s": 210.1980021568478,
+            "peak_requested_nm": 0.021781709064889233,
+            "peak_applied_nm": 0.021781709064889233,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": 2.5444437451708134e-14,
+            "rise_s": 0.35,
+            "settling_s": 3.96,
+            "overshoot_percent": 27.57791174316573
+          },
+          "pitch": {
+            "rmse_deg": 12.181894610665225,
+            "mae_deg": 4.738623624928408,
+            "max_error_deg": 40.0,
+            "peak_velocity_deg_s": 129.17233873397333,
+            "peak_requested_nm": 0.003127630019573838,
+            "peak_applied_nm": 0.003127630019573838,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": -3.180554681463517e-14,
+            "rise_s": 0.35,
+            "settling_s": 4.08,
+            "overshoot_percent": 0.135513614476368
+          }
+        }
+      ]
+    },
+    {
+      "wn": 10,
+      "integral": 0,
+      "gains": [
+        [
+          0.03,
+          0.004599999999999999,
+          0.0
+        ],
+        [
+          0.006999999999999999,
+          0.0009599999999999999,
+          0.0
+        ]
+      ],
+      "score": 1.6627667259073058,
+      "results": [
+        {
+          "case": "D01",
+          "status": "completed",
+          "samples": 1001,
+          "seconds": 0.012820300005842,
+          "yaw": {
+            "rmse_deg": 3.270144036364822,
+            "mae_deg": 0.5409240185745476,
+            "max_error_deg": 29.999999999999996,
+            "peak_velocity_deg_s": 122.29922069934614,
+            "peak_requested_nm": 0.015707963267948963,
+            "peak_applied_nm": 0.015707963267948963,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": -3.180554681463517e-14,
+            "rise_s": 0.28,
+            "settling_s": 0.47,
+            "overshoot_percent": 0.0994180060604144
+          },
+          "pitch": {
+            "rmse_deg": 0.0,
+            "mae_deg": 0.0,
+            "max_error_deg": 0.0,
+            "peak_velocity_deg_s": 0.0,
+            "peak_requested_nm": 0.0,
+            "peak_applied_nm": 0.0,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": null,
+            "rise_s": null,
+            "settling_s": null,
+            "overshoot_percent": null
+          }
+        },
+        {
+          "case": "D02",
+          "status": "completed",
+          "samples": 1001,
+          "seconds": 0.01237140002194792,
+          "yaw": {
+            "rmse_deg": 0.0,
+            "mae_deg": 0.0,
+            "max_error_deg": 0.0,
+            "peak_velocity_deg_s": 0.0,
+            "peak_requested_nm": 0.0,
+            "peak_applied_nm": 0.0,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": null,
+            "rise_s": null,
+            "settling_s": null,
+            "overshoot_percent": null
+          },
+          "pitch": {
+            "rmse_deg": 2.7276957919646048,
+            "mae_deg": 0.45099923339003234,
+            "max_error_deg": 25.0,
+            "peak_velocity_deg_s": 101.75205149749242,
+            "peak_requested_nm": 0.003054326190990076,
+            "peak_applied_nm": 0.003054326190990076,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": -1.5902773407317584e-14,
+            "rise_s": 0.28,
+            "settling_s": 0.47,
+            "overshoot_percent": 0.11778572164165002
+          }
+        },
+        {
+          "case": "D03",
+          "status": "completed",
+          "samples": 1001,
+          "seconds": 0.012722799991024658,
+          "yaw": {
+            "rmse_deg": 0.0,
+            "mae_deg": 0.0,
+            "max_error_deg": 0.0,
+            "peak_velocity_deg_s": 0.0,
+            "peak_requested_nm": 0.0,
+            "peak_applied_nm": 0.0,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": null,
+            "rise_s": null,
+            "settling_s": null,
+            "overshoot_percent": null
+          },
+          "pitch": {
+            "rmse_deg": 19.280676422545717,
+            "mae_deg": 19.106032329300916,
+            "max_error_deg": 33.311244248577765,
+            "peak_velocity_deg_s": 78.26362455595037,
+            "peak_requested_nm": 0.004099444400328391,
+            "peak_applied_nm": 0.004099444400328391,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": 19.218809042473442,
+            "rise_s": null,
+            "settling_s": null,
+            "overshoot_percent": 0
+          }
+        },
+        {
+          "case": "D04",
+          "status": "completed",
+          "samples": 1001,
+          "seconds": 0.014565999998012558,
+          "yaw": {
+            "rmse_deg": 7.8560594900991685,
+            "mae_deg": 2.3173319662859333,
+            "max_error_deg": 65.0,
+            "peak_velocity_deg_s": 264.98164484858336,
+            "peak_requested_nm": 0.034033920413889425,
+            "peak_applied_nm": 0.034033920413889425,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": 0.0,
+            "rise_s": 0.28,
+            "settling_s": 3.82,
+            "overshoot_percent": 17.646997487566864
+          },
+          "pitch": {
+            "rmse_deg": 8.482573395694793,
+            "mae_deg": 3.176102402435659,
+            "max_error_deg": 40.0,
+            "peak_velocity_deg_s": 162.80328239598785,
+            "peak_requested_nm": 0.004886921905584122,
+            "peak_applied_nm": 0.004886921905584122,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": -5.724998426634331e-14,
+            "rise_s": 0.28,
+            "settling_s": 3.93,
+            "overshoot_percent": 0.11778572164167223
+          }
+        }
+      ]
+    }
+  ],
+  "PID": [
+    {
+      "wn": 7,
+      "integral": 0.5,
+      "gains": [
+        [
+          0.0147,
+          0.0029799999999999996,
+          0.00735
+        ],
+        [
+          0.00343,
+          0.0005819999999999998,
+          0.001715
+        ]
+      ],
+      "score": 1.2870458439266041,
+      "results": [
+        {
+          "case": "D01",
+          "status": "completed",
+          "samples": 1001,
+          "seconds": 0.015590299997711554,
+          "yaw": {
+            "rmse_deg": 3.9819963630039252,
+            "mae_deg": 1.3858288998670099,
+            "max_error_deg": 29.999999999999996,
+            "peak_velocity_deg_s": 88.96843689484353,
+            "peak_requested_nm": 0.007735386511301467,
+            "peak_applied_nm": 0.007735386511301467,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": -0.03177530786020876,
+            "rise_s": 0.33,
+            "settling_s": 3.93,
+            "overshoot_percent": 10.935771144290406
+          },
+          "pitch": {
+            "rmse_deg": 0.0,
+            "mae_deg": 0.0,
+            "max_error_deg": 0.0,
+            "peak_velocity_deg_s": 0.0,
+            "peak_requested_nm": 0.0,
+            "peak_applied_nm": 0.0,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": null,
+            "rise_s": null,
+            "settling_s": null,
+            "overshoot_percent": null
+          }
+        },
+        {
+          "case": "D02",
+          "status": "completed",
+          "samples": 1001,
+          "seconds": 0.013501299981726333,
+          "yaw": {
+            "rmse_deg": 0.0,
+            "mae_deg": 0.0,
+            "max_error_deg": 0.0,
+            "peak_velocity_deg_s": 0.0,
+            "peak_requested_nm": 0.0,
+            "peak_applied_nm": 0.0,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": null,
+            "rise_s": null,
+            "settling_s": null,
+            "overshoot_percent": null
+          },
+          "pitch": {
+            "rmse_deg": 3.3220431899614677,
+            "mae_deg": 1.1563253468924073,
+            "max_error_deg": 25.0,
+            "peak_velocity_deg_s": 74.03326188950116,
+            "peak_requested_nm": 0.0015041029327530634,
+            "peak_applied_nm": 0.0015041029327530634,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": -0.02647099475771607,
+            "rise_s": 0.33,
+            "settling_s": 3.93,
+            "overshoot_percent": 10.986518305532256
+          }
+        },
+        {
+          "case": "D03",
+          "status": "completed",
+          "samples": 1001,
+          "seconds": 0.017769199999747798,
+          "yaw": {
+            "rmse_deg": 0.0,
+            "mae_deg": 0.0,
+            "max_error_deg": 0.0,
+            "peak_velocity_deg_s": 0.0,
+            "peak_requested_nm": 0.0,
+            "peak_applied_nm": 0.0,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": null,
+            "rise_s": null,
+            "settling_s": null,
+            "overshoot_percent": null
+          },
+          "pitch": {
+            "rmse_deg": 12.843144143412172,
+            "mae_deg": 7.583640066041008,
+            "max_error_deg": 46.36595027172537,
+            "peak_velocity_deg_s": 109.42833433397874,
+            "peak_requested_nm": 0.003104899592789112,
+            "peak_applied_nm": 0.003104899592789112,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": 0.07726341394126614,
+            "rise_s": 3.26,
+            "settling_s": 6.58,
+            "overshoot_percent": 0
+          }
+        },
+        {
+          "case": "D04",
+          "status": "completed",
+          "samples": 1001,
+          "seconds": 0.013579899998148903,
+          "yaw": {
+            "rmse_deg": 11.02077246091669,
+            "mae_deg": 6.18226978204251,
+            "max_error_deg": 65.0,
+            "peak_velocity_deg_s": 192.76494660549434,
+            "peak_requested_nm": 0.016760004107819845,
+            "peak_applied_nm": 0.016760004107819845,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": 0.517440857528357,
+            "rise_s": 0.33,
+            "settling_s": 7.4,
+            "overshoot_percent": 35.27386434975639
+          },
+          "pitch": {
+            "rmse_deg": 14.606762124867295,
+            "mae_deg": 9.33528138501541,
+            "max_error_deg": 43.346637901268075,
+            "peak_velocity_deg_s": 160.39149165381428,
+            "peak_requested_nm": 0.003199216364010489,
+            "peak_applied_nm": 0.003199216364010489,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": -1.2985960609020781,
+            "rise_s": 0.33,
+            "settling_s": null,
+            "overshoot_percent": 47.59387995672893
+          }
+        }
+      ]
+    },
+    {
+      "wn": 7,
+      "integral": 1.0,
+      "gains": [
+        [
+          0.0147,
+          0.0029799999999999996,
+          0.0147
+        ],
+        [
+          0.00343,
+          0.0005819999999999998,
+          0.00343
+        ]
+      ],
+      "score": null,
+      "results": [
+        {
+          "case": "D01",
+          "status": "completed",
+          "samples": 1001,
+          "seconds": 0.014377400017110631,
+          "yaw": {
+            "rmse_deg": 4.064199719978257,
+            "mae_deg": 1.3096456667700074,
+            "max_error_deg": 29.999999999999996,
+            "peak_velocity_deg_s": 93.57313756295873,
+            "peak_requested_nm": 0.007773871021307942,
+            "peak_applied_nm": 0.007773871021307942,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": -3.912261312869251e-05,
+            "rise_s": 0.29,
+            "settling_s": 2.54,
+            "overshoot_percent": 19.40377385411731
+          },
+          "pitch": {
+            "rmse_deg": 0.0,
+            "mae_deg": 0.0,
+            "max_error_deg": 0.0,
+            "peak_velocity_deg_s": 0.0,
+            "peak_requested_nm": 0.0,
+            "peak_applied_nm": 0.0,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": null,
+            "rise_s": null,
+            "settling_s": null,
+            "overshoot_percent": null
+          }
+        },
+        {
+          "case": "D02",
+          "status": "completed",
+          "samples": 1001,
+          "seconds": 0.013034600007813424,
+          "yaw": {
+            "rmse_deg": 0.0,
+            "mae_deg": 0.0,
+            "max_error_deg": 0.0,
+            "peak_velocity_deg_s": 0.0,
+            "peak_requested_nm": 0.0,
+            "peak_applied_nm": 0.0,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": null,
+            "rise_s": null,
+            "settling_s": null,
+            "overshoot_percent": null
+          },
+          "pitch": {
+            "rmse_deg": 3.3912415423808446,
+            "mae_deg": 1.0930033646595763,
+            "max_error_deg": 25.0,
+            "peak_velocity_deg_s": 77.8883623306816,
+            "peak_requested_nm": 0.001511586031920989,
+            "peak_applied_nm": 0.001511586031920989,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": -3.283237175061038e-05,
+            "rise_s": 0.29,
+            "settling_s": 2.54,
+            "overshoot_percent": 19.49064975399355
+          }
+        },
+        {
+          "case": "D03",
+          "status": "completed",
+          "samples": 1001,
+          "seconds": 0.015191400016192347,
+          "yaw": {
+            "rmse_deg": 0.0,
+            "mae_deg": 0.0,
+            "max_error_deg": 0.0,
+            "peak_velocity_deg_s": 0.0,
+            "peak_requested_nm": 0.0,
+            "peak_applied_nm": 0.0,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": null,
+            "rise_s": null,
+            "settling_s": null,
+            "overshoot_percent": null
+          },
+          "pitch": {
+            "rmse_deg": 9.571277248525568,
+            "mae_deg": 3.80038035251391,
+            "max_error_deg": 44.84480338300259,
+            "peak_velocity_deg_s": 109.03333029180736,
+            "peak_requested_nm": 0.0032089472653851303,
+            "peak_applied_nm": 0.0032089472653851303,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": -6.019341323104405e-07,
+            "rise_s": 1.25,
+            "settling_s": 2.45,
+            "overshoot_percent": 0.1736385471531987
+          }
+        },
+        {
+          "case": "D04",
+          "status": "joint_limit",
+          "samples": 437,
+          "seconds": 0.005392099992604926,
+          "yaw": {
+            "rmse_deg": 15.495173225937247,
+            "mae_deg": 10.2604434526523,
+            "max_error_deg": 65.0,
+            "peak_velocity_deg_s": 202.7417980530773,
+            "peak_requested_nm": 0.016843387212833877,
+            "peak_applied_nm": 0.016843387212833877,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": true,
+            "numerical_failure": false,
+            "steady_error_deg": null,
+            "rise_s": 0.29,
+            "settling_s": null,
+            "overshoot_percent": 30.87927586550625
+          },
+          "pitch": {
+            "rmse_deg": 18.16650489637763,
+            "mae_deg": 11.933575517615601,
+            "max_error_deg": 41.322287632283576,
+            "peak_velocity_deg_s": 171.97712008487227,
+            "peak_requested_nm": 0.00331136654692012,
+            "peak_applied_nm": 0.00331136654692012,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": true,
+            "numerical_failure": false,
+            "steady_error_deg": null,
+            "rise_s": 0.29,
+            "settling_s": null,
+            "overshoot_percent": 50.654886258761245
+          }
+        }
+      ]
+    },
+    {
+      "wn": 7,
+      "integral": 2.0,
+      "gains": [
+        [
+          0.0147,
+          0.0029799999999999996,
+          0.0294
+        ],
+        [
+          0.00343,
+          0.0005819999999999998,
+          0.00686
+        ]
+      ],
+      "score": null,
+      "results": [
+        {
+          "case": "D01",
+          "status": "completed",
+          "samples": 1001,
+          "seconds": 0.013245999987702817,
+          "yaw": {
+            "rmse_deg": 4.245120054742632,
+            "mae_deg": 1.279910127167841,
+            "max_error_deg": 29.999999999999996,
+            "peak_velocity_deg_s": 103.42975021242032,
+            "peak_requested_nm": 0.007850840041320892,
+            "peak_applied_nm": 0.007850840041320892,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": 4.350286232771256e-09,
+            "rise_s": 0.25,
+            "settling_s": 1.48,
+            "overshoot_percent": 32.84209753011898
+          },
+          "pitch": {
+            "rmse_deg": 0.0,
+            "mae_deg": 0.0,
+            "max_error_deg": 0.0,
+            "peak_velocity_deg_s": 0.0,
+            "peak_requested_nm": 0.0,
+            "peak_applied_nm": 0.0,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": null,
+            "rise_s": null,
+            "settling_s": null,
+            "overshoot_percent": null
+          }
+        },
+        {
+          "case": "D02",
+          "status": "completed",
+          "samples": 1001,
+          "seconds": 0.012945900001795962,
+          "yaw": {
+            "rmse_deg": 0.0,
+            "mae_deg": 0.0,
+            "max_error_deg": 0.0,
+            "peak_velocity_deg_s": 0.0,
+            "peak_requested_nm": 0.0,
+            "peak_applied_nm": 0.0,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": null,
+            "rise_s": null,
+            "settling_s": null,
+            "overshoot_percent": null
+          },
+          "pitch": {
+            "rmse_deg": 3.5436747347026247,
+            "mae_deg": 1.0689115433285004,
+            "max_error_deg": 25.0,
+            "peak_velocity_deg_s": 86.1405481145687,
+            "peak_requested_nm": 0.0015265522302568403,
+            "peak_applied_nm": 0.0015265522302568403,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": 6.384375947366156e-09,
+            "rise_s": 0.25,
+            "settling_s": 1.47,
+            "overshoot_percent": 32.98683526303887
+          }
+        },
+        {
+          "case": "D03",
+          "status": "completed",
+          "samples": 1001,
+          "seconds": 0.013961699994979426,
+          "yaw": {
+            "rmse_deg": 0.0,
+            "mae_deg": 0.0,
+            "max_error_deg": 0.0,
+            "peak_velocity_deg_s": 0.0,
+            "peak_requested_nm": 0.0,
+            "peak_applied_nm": 0.0,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": null,
+            "rise_s": null,
+            "settling_s": null,
+            "overshoot_percent": null
+          },
+          "pitch": {
+            "rmse_deg": 7.5538974737152556,
+            "mae_deg": 2.4951462284312553,
+            "max_error_deg": 41.88009880798338,
+            "peak_velocity_deg_s": 108.24413499807132,
+            "peak_requested_nm": 0.0033972958664070523,
+            "peak_applied_nm": 0.0033972958664070523,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": 9.156810544210358e-06,
+            "rise_s": 0.25,
+            "settling_s": 2.46,
+            "overshoot_percent": 29.790530412688575
+          }
+        },
+        {
+          "case": "D04",
+          "status": "joint_limit",
+          "samples": 423,
+          "seconds": 0.01537159999134019,
+          "yaw": {
+            "rmse_deg": 15.469591095354712,
+            "mae_deg": 9.501495268242884,
+            "max_error_deg": 65.0,
+            "peak_velocity_deg_s": 224.09779212691066,
+            "peak_requested_nm": 0.017010153422861933,
+            "peak_applied_nm": 0.017010153422861933,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": true,
+            "numerical_failure": false,
+            "steady_error_deg": null,
+            "rise_s": 0.25,
+            "settling_s": null,
+            "overshoot_percent": 32.842097530119
+          },
+          "pitch": {
+            "rmse_deg": 15.95893098940795,
+            "mae_deg": 10.36802046662496,
+            "max_error_deg": 40.0,
+            "peak_velocity_deg_s": 175.75466126362286,
+            "peak_requested_nm": 0.003510944765254281,
+            "peak_applied_nm": 0.003510944765254281,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": true,
+            "numerical_failure": false,
+            "steady_error_deg": null,
+            "rise_s": 0.25,
+            "settling_s": null,
+            "overshoot_percent": 53.42908595340528
+          }
+        }
+      ]
+    },
+    {
+      "wn": 8,
+      "integral": 0.5,
+      "gains": [
+        [
+          0.0192,
+          0.00352,
+          0.0096
+        ],
+        [
+          0.00448,
+          0.0007080000000000001,
+          0.00224
+        ]
+      ],
+      "score": 1.1484101568511107,
+      "results": [
+        {
+          "case": "D01",
+          "status": "completed",
+          "samples": 1001,
+          "seconds": 0.013016499986406416,
+          "yaw": {
+            "rmse_deg": 3.7163748931366785,
+            "mae_deg": 1.2230071081403204,
+            "max_error_deg": 29.999999999999996,
+            "peak_velocity_deg_s": 101.43468105952158,
+            "peak_requested_nm": 0.010103361973944772,
+            "peak_applied_nm": 0.010103361973944772,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": -0.029249078966862473,
+            "rise_s": 0.3,
+            "settling_s": 3.67,
+            "overshoot_percent": 9.730705127366601
+          },
+          "pitch": {
+            "rmse_deg": 0.0,
+            "mae_deg": 0.0,
+            "max_error_deg": 0.0,
+            "peak_velocity_deg_s": 0.0,
+            "peak_requested_nm": 0.0,
+            "peak_applied_nm": 0.0,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": null,
+            "rise_s": null,
+            "settling_s": null,
+            "overshoot_percent": null
+          }
+        },
+        {
+          "case": "D02",
+          "status": "completed",
+          "samples": 1001,
+          "seconds": 0.013237400009529665,
+          "yaw": {
+            "rmse_deg": 0.0,
+            "mae_deg": 0.0,
+            "max_error_deg": 0.0,
+            "peak_velocity_deg_s": 0.0,
+            "peak_requested_nm": 0.0,
+            "peak_applied_nm": 0.0,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": null,
+            "rise_s": null,
+            "settling_s": null,
+            "overshoot_percent": null
+          },
+          "pitch": {
+            "rmse_deg": 3.100371176551963,
+            "mae_deg": 1.020417619846837,
+            "max_error_deg": 25.0,
+            "peak_velocity_deg_s": 84.40403997137307,
+            "peak_requested_nm": 0.0019645426060448173,
+            "peak_applied_nm": 0.0019645426060448173,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": -0.024367321800544274,
+            "rise_s": 0.3,
+            "settling_s": 3.67,
+            "overshoot_percent": 9.77665203259308
+          }
+        },
+        {
+          "case": "D03",
+          "status": "completed",
+          "samples": 1001,
+          "seconds": 0.014419499988434836,
+          "yaw": {
+            "rmse_deg": 0.0,
+            "mae_deg": 0.0,
+            "max_error_deg": 0.0,
+            "peak_velocity_deg_s": 0.0,
+            "peak_requested_nm": 0.0,
+            "peak_applied_nm": 0.0,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": null,
+            "rise_s": null,
+            "settling_s": null,
+            "overshoot_percent": null
+          },
+          "pitch": {
+            "rmse_deg": 10.058468639059463,
+            "mae_deg": 5.803031769228775,
+            "max_error_deg": 40.223176222499056,
+            "peak_velocity_deg_s": 96.45814734293806,
+            "peak_requested_nm": 0.003452560100164599,
+            "peak_applied_nm": 0.003452560100164599,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": 0.08203877959800883,
+            "rise_s": 3.47,
+            "settling_s": 6.37,
+            "overshoot_percent": 0
+          }
+        },
+        {
+          "case": "D04",
+          "status": "completed",
+          "samples": 1001,
+          "seconds": 0.012526400008937344,
+          "yaw": {
+            "rmse_deg": 9.641131892301116,
+            "mae_deg": 5.019669800441798,
+            "max_error_deg": 65.0,
+            "peak_velocity_deg_s": 219.77514229563013,
+            "peak_requested_nm": 0.02189061761021368,
+            "peak_applied_nm": 0.02189061761021368,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": 0.38723436659965815,
+            "rise_s": 0.3,
+            "settling_s": 6.86,
+            "overshoot_percent": 27.64307440114333
+          },
+          "pitch": {
+            "rmse_deg": 11.556731654635898,
+            "mae_deg": 7.334392981776916,
+            "max_error_deg": 40.0,
+            "peak_velocity_deg_s": 138.13471619483724,
+            "peak_requested_nm": 0.003206464936479873,
+            "peak_applied_nm": 0.003206464936479873,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": -1.0045274194110931,
+            "rise_s": 0.3,
+            "settling_s": null,
+            "overshoot_percent": 36.89673822088568
+          }
+        }
+      ]
+    },
+    {
+      "wn": 8,
+      "integral": 1.0,
+      "gains": [
+        [
+          0.0192,
+          0.00352,
+          0.0192
+        ],
+        [
+          0.00448,
+          0.0007080000000000001,
+          0.00448
+        ]
+      ],
+      "score": null,
+      "results": [
+        {
+          "case": "D01",
+          "status": "completed",
+          "samples": 1001,
+          "seconds": 0.012634600017918274,
+          "yaw": {
+            "rmse_deg": 3.7824581196710527,
+            "mae_deg": 1.1605394086565917,
+            "max_error_deg": 29.999999999999996,
+            "peak_velocity_deg_s": 105.99396347000175,
+            "peak_requested_nm": 0.01015362745640221,
+            "peak_applied_nm": 0.01015362745640221,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": -7.616320713934975e-05,
+            "rise_s": 0.26,
+            "settling_s": 2.45,
+            "overshoot_percent": 17.404754011792335
+          },
+          "pitch": {
+            "rmse_deg": 0.0,
+            "mae_deg": 0.0,
+            "max_error_deg": 0.0,
+            "peak_velocity_deg_s": 0.0,
+            "peak_requested_nm": 0.0,
+            "peak_applied_nm": 0.0,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": null,
+            "rise_s": null,
+            "settling_s": null,
+            "overshoot_percent": null
+          }
+        },
+        {
+          "case": "D02",
+          "status": "completed",
+          "samples": 1001,
+          "seconds": 0.016474799980642274,
+          "yaw": {
+            "rmse_deg": 0.0,
+            "mae_deg": 0.0,
+            "max_error_deg": 0.0,
+            "peak_velocity_deg_s": 0.0,
+            "peak_requested_nm": 0.0,
+            "peak_applied_nm": 0.0,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": null,
+            "rise_s": null,
+            "settling_s": null,
+            "overshoot_percent": null
+          },
+          "pitch": {
+            "rmse_deg": 3.155996555779642,
+            "mae_deg": 0.9685230581077515,
+            "max_error_deg": 25.0,
+            "peak_velocity_deg_s": 88.23074169769927,
+            "peak_requested_nm": 0.0019743164498559856,
+            "peak_applied_nm": 0.0019743164498559856,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": -6.365270218217282e-05,
+            "rise_s": 0.26,
+            "settling_s": 2.45,
+            "overshoot_percent": 17.482138311877684
+          }
+        },
+        {
+          "case": "D03",
+          "status": "completed",
+          "samples": 1001,
+          "seconds": 0.014878700021654367,
+          "yaw": {
+            "rmse_deg": 0.0,
+            "mae_deg": 0.0,
+            "max_error_deg": 0.0,
+            "peak_velocity_deg_s": 0.0,
+            "peak_requested_nm": 0.0,
+            "peak_applied_nm": 0.0,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": null,
+            "rise_s": null,
+            "settling_s": null,
+            "overshoot_percent": null
+          },
+          "pitch": {
+            "rmse_deg": 7.569374217350769,
+            "mae_deg": 2.905591575207656,
+            "max_error_deg": 38.681737372685525,
+            "peak_velocity_deg_s": 96.17155036900066,
+            "peak_requested_nm": 0.0035430999073601346,
+            "peak_applied_nm": 0.0035430999073601346,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": 3.005805998342776e-07,
+            "rise_s": 1.33,
+            "settling_s": 2.44,
+            "overshoot_percent": 0
+          }
+        },
+        {
+          "case": "D04",
+          "status": "joint_limit",
+          "samples": 441,
+          "seconds": 0.0055262999958358705,
+          "yaw": {
+            "rmse_deg": 13.80865541885739,
+            "mae_deg": 8.678614965910619,
+            "max_error_deg": 65.0,
+            "peak_velocity_deg_s": 229.6535875183371,
+            "peak_requested_nm": 0.021999526155538126,
+            "peak_applied_nm": 0.021999526155538126,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": true,
+            "numerical_failure": false,
+            "steady_error_deg": null,
+            "rise_s": 0.26,
+            "settling_s": null,
+            "overshoot_percent": 24.227331954052133
+          },
+          "pitch": {
+            "rmse_deg": 14.694237704808295,
+            "mae_deg": 9.787433265793098,
+            "max_error_deg": 40.0,
+            "peak_velocity_deg_s": 145.7837178055247,
+            "peak_requested_nm": 0.0032953414853768414,
+            "peak_applied_nm": 0.0032953414853768414,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": true,
+            "numerical_failure": false,
+            "steady_error_deg": null,
+            "rise_s": 0.26,
+            "settling_s": null,
+            "overshoot_percent": 50.55981905099358
+          }
+        }
+      ]
+    },
+    {
+      "wn": 8,
+      "integral": 2.0,
+      "gains": [
+        [
+          0.0192,
+          0.00352,
+          0.0384
+        ],
+        [
+          0.00448,
+          0.0007080000000000001,
+          0.00896
+        ]
+      ],
+      "score": null,
+      "results": [
+        {
+          "case": "D01",
+          "status": "completed",
+          "samples": 1001,
+          "seconds": 0.012684500019531697,
+          "yaw": {
+            "rmse_deg": 3.9259264073292313,
+            "mae_deg": 1.1029490983883208,
+            "max_error_deg": 29.999999999999996,
+            "peak_velocity_deg_s": 115.77511675628634,
+            "peak_requested_nm": 0.010254158421317083,
+            "peak_applied_nm": 0.010254158421317083,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": -2.498903291019746e-10,
+            "rise_s": 0.23,
+            "settling_s": 1.42,
+            "overshoot_percent": 29.75496118704417
+          },
+          "pitch": {
+            "rmse_deg": 0.0,
+            "mae_deg": 0.0,
+            "max_error_deg": 0.0,
+            "peak_velocity_deg_s": 0.0,
+            "peak_requested_nm": 0.0,
+            "peak_applied_nm": 0.0,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": null,
+            "rise_s": null,
+            "settling_s": null,
+            "overshoot_percent": null
+          }
+        },
+        {
+          "case": "D02",
+          "status": "completed",
+          "samples": 1001,
+          "seconds": 0.013202400004956871,
+          "yaw": {
+            "rmse_deg": 0.0,
+            "mae_deg": 0.0,
+            "max_error_deg": 0.0,
+            "peak_velocity_deg_s": 0.0,
+            "peak_requested_nm": 0.0,
+            "peak_applied_nm": 0.0,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": null,
+            "rise_s": null,
+            "settling_s": null,
+            "overshoot_percent": null
+          },
+          "pitch": {
+            "rmse_deg": 3.276851845805762,
+            "mae_deg": 0.9207745471350988,
+            "max_error_deg": 25.0,
+            "peak_velocity_deg_s": 96.39909406712074,
+            "peak_requested_nm": 0.001993864137478322,
+            "peak_applied_nm": 0.001993864137478322,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": -1.6831005568883985e-10,
+            "rise_s": 0.23,
+            "settling_s": 1.42,
+            "overshoot_percent": 29.886288616934877
+          }
+        },
+        {
+          "case": "D03",
+          "status": "completed",
+          "samples": 1001,
+          "seconds": 0.014304600015748292,
+          "yaw": {
+            "rmse_deg": 0.0,
+            "mae_deg": 0.0,
+            "max_error_deg": 0.0,
+            "peak_velocity_deg_s": 0.0,
+            "peak_requested_nm": 0.0,
+            "peak_applied_nm": 0.0,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": null,
+            "rise_s": null,
+            "settling_s": null,
+            "overshoot_percent": null
+          },
+          "pitch": {
+            "rmse_deg": 6.019008374981424,
+            "mae_deg": 1.8786581574652534,
+            "max_error_deg": 35.70246094077909,
+            "peak_velocity_deg_s": 95.59884287513933,
+            "peak_requested_nm": 0.003700684462900933,
+            "peak_applied_nm": 0.003700684462900933,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": 1.0046934883849556e-07,
+            "rise_s": 0.24,
+            "settling_s": 1.51,
+            "overshoot_percent": 23.07017680204888
+          }
+        },
+        {
+          "case": "D04",
+          "status": "joint_limit",
+          "samples": 424,
+          "seconds": 0.00522120000096038,
+          "yaw": {
+            "rmse_deg": 13.923151334200465,
+            "mae_deg": 7.915014485991972,
+            "max_error_deg": 65.0,
+            "peak_velocity_deg_s": 250.846086305287,
+            "peak_requested_nm": 0.022217343246187016,
+            "peak_applied_nm": 0.022217343246187016,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": true,
+            "numerical_failure": false,
+            "steady_error_deg": null,
+            "rise_s": 0.23,
+            "settling_s": null,
+            "overshoot_percent": 29.754961187044195
+          },
+          "pitch": {
+            "rmse_deg": 13.066149605385506,
+            "mae_deg": 8.360512058330837,
+            "max_error_deg": 40.0,
+            "peak_velocity_deg_s": 154.23855050739323,
+            "peak_requested_nm": 0.003461650971675974,
+            "peak_applied_nm": 0.003461650971675974,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": true,
+            "numerical_failure": false,
+            "steady_error_deg": null,
+            "rise_s": 0.23,
+            "settling_s": null,
+            "overshoot_percent": 51.626340474492814
+          }
+        }
+      ]
+    },
+    {
+      "wn": 10,
+      "integral": 0.5,
+      "gains": [
+        [
+          0.03,
+          0.004599999999999999,
+          0.015
+        ],
+        [
+          0.006999999999999999,
+          0.0009599999999999999,
+          0.0034999999999999996
+        ]
+      ],
+      "score": 0.9357719719681471,
+      "results": [
+        {
+          "case": "D01",
+          "status": "completed",
+          "samples": 1001,
+          "seconds": 0.012645199982216582,
+          "yaw": {
+            "rmse_deg": 3.3142500612967796,
+            "mae_deg": 0.9909636106983926,
+            "max_error_deg": 29.999999999999996,
+            "peak_velocity_deg_s": 126.62797853525767,
+            "peak_requested_nm": 0.01578650308428871,
+            "peak_applied_nm": 0.01578650308428871,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": -0.024942518344816613,
+            "rise_s": 0.24,
+            "settling_s": 3.22,
+            "overshoot_percent": 7.976988381865913
+          },
+          "pitch": {
+            "rmse_deg": 0.0,
+            "mae_deg": 0.0,
+            "max_error_deg": 0.0,
+            "peak_velocity_deg_s": 0.0,
+            "peak_requested_nm": 0.0,
+            "peak_applied_nm": 0.0,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": null,
+            "rise_s": null,
+            "settling_s": null,
+            "overshoot_percent": null
+          }
+        },
+        {
+          "case": "D02",
+          "status": "completed",
+          "samples": 1001,
+          "seconds": 0.015801999979885295,
+          "yaw": {
+            "rmse_deg": 0.0,
+            "mae_deg": 0.0,
+            "max_error_deg": 0.0,
+            "peak_velocity_deg_s": 0.0,
+            "peak_requested_nm": 0.0,
+            "peak_applied_nm": 0.0,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": null,
+            "rise_s": null,
+            "settling_s": null,
+            "overshoot_percent": null
+          },
+          "pitch": {
+            "rmse_deg": 2.764807103561106,
+            "mae_deg": 0.8267318341219743,
+            "max_error_deg": 25.0,
+            "peak_velocity_deg_s": 105.34673311376639,
+            "peak_requested_nm": 0.0030695978219450267,
+            "peak_applied_nm": 0.0030695978219450267,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": -0.02078068527943527,
+            "rise_s": 0.24,
+            "settling_s": 3.22,
+            "overshoot_percent": 8.015004774726542
+          }
+        },
+        {
+          "case": "D03",
+          "status": "completed",
+          "samples": 1001,
+          "seconds": 0.013147199992090464,
+          "yaw": {
+            "rmse_deg": 0.0,
+            "mae_deg": 0.0,
+            "max_error_deg": 0.0,
+            "peak_velocity_deg_s": 0.0,
+            "peak_requested_nm": 0.0,
+            "peak_applied_nm": 0.0,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": null,
+            "rise_s": null,
+            "settling_s": null,
+            "overshoot_percent": null
+          },
+          "pitch": {
+            "rmse_deg": 6.651217090474708,
+            "mae_deg": 3.71059704796368,
+            "max_error_deg": 31.800661324670905,
+            "peak_velocity_deg_s": 78.0483440454812,
+            "peak_requested_nm": 0.004173802008020271,
+            "peak_applied_nm": 0.004173802008020271,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": 0.07334601915352228,
+            "rise_s": 3.64,
+            "settling_s": 5.88,
+            "overshoot_percent": 0
+          }
+        },
+        {
+          "case": "D04",
+          "status": "completed",
+          "samples": 1001,
+          "seconds": 0.012914599996292964,
+          "yaw": {
+            "rmse_deg": 7.965953817619882,
+            "mae_deg": 3.5816720058947604,
+            "max_error_deg": 65.0,
+            "peak_velocity_deg_s": 274.36062015972493,
+            "peak_requested_nm": 0.03420409001595887,
+            "peak_applied_nm": 0.03420409001595887,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": 0.23547588365549346,
+            "rise_s": 0.24,
+            "settling_s": 5.89,
+            "overshoot_percent": 18.432069761032864
+          },
+          "pitch": {
+            "rmse_deg": 8.011378154107165,
+            "mae_deg": 4.933111564462827,
+            "max_error_deg": 40.0,
+            "peak_velocity_deg_s": 168.5547729820262,
+            "peak_requested_nm": 0.004911356515112043,
+            "peak_applied_nm": 0.004911356515112043,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": -0.6536272468142728,
+            "rise_s": 0.24,
+            "settling_s": 8.62,
+            "overshoot_percent": 24.113129475546422
+          }
+        }
+      ]
+    },
+    {
+      "wn": 10,
+      "integral": 1.0,
+      "gains": [
+        [
+          0.03,
+          0.004599999999999999,
+          0.03
+        ],
+        [
+          0.006999999999999999,
+          0.0009599999999999999,
+          0.006999999999999999
+        ]
+      ],
+      "score": 0.7103528408239912,
+      "results": [
+        {
+          "case": "D01",
+          "status": "completed",
+          "samples": 1001,
+          "seconds": 0.012881900009233505,
+          "yaw": {
+            "rmse_deg": 3.360199972745058,
+            "mae_deg": 0.9464418216694432,
+            "max_error_deg": 29.999999999999996,
+            "peak_velocity_deg_s": 131.1684664132687,
+            "peak_requested_nm": 0.015865042900628453,
+            "peak_applied_nm": 0.015865042900628453,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": -0.00013337820375024156,
+            "rise_s": 0.23,
+            "settling_s": 2.28,
+            "overshoot_percent": 14.448204812300137
+          },
+          "pitch": {
+            "rmse_deg": 0.0,
+            "mae_deg": 0.0,
+            "max_error_deg": 0.0,
+            "peak_velocity_deg_s": 0.0,
+            "peak_requested_nm": 0.0,
+            "peak_applied_nm": 0.0,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": null,
+            "rise_s": null,
+            "settling_s": null,
+            "overshoot_percent": null
+          }
+        },
+        {
+          "case": "D02",
+          "status": "completed",
+          "samples": 1001,
+          "seconds": 0.014944199996534735,
+          "yaw": {
+            "rmse_deg": 0.0,
+            "mae_deg": 0.0,
+            "max_error_deg": 0.0,
+            "peak_velocity_deg_s": 0.0,
+            "peak_requested_nm": 0.0,
+            "peak_applied_nm": 0.0,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": null,
+            "rise_s": null,
+            "settling_s": null,
+            "overshoot_percent": null
+          },
+          "pitch": {
+            "rmse_deg": 2.803483538927835,
+            "mae_deg": 0.7897824919364893,
+            "max_error_deg": 25.0,
+            "peak_velocity_deg_s": 109.18158545623871,
+            "peak_requested_nm": 0.003084869452899977,
+            "peak_applied_nm": 0.003084869452899977,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": -0.00011123793853452416,
+            "rise_s": 0.23,
+            "settling_s": 2.28,
+            "overshoot_percent": 14.514388755096252
+          }
+        },
+        {
+          "case": "D03",
+          "status": "completed",
+          "samples": 1001,
+          "seconds": 0.014785800012759864,
+          "yaw": {
+            "rmse_deg": 0.0,
+            "mae_deg": 0.0,
+            "max_error_deg": 0.0,
+            "peak_velocity_deg_s": 0.0,
+            "peak_requested_nm": 0.0,
+            "peak_applied_nm": 0.0,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": null,
+            "rise_s": null,
+            "settling_s": null,
+            "overshoot_percent": null
+          },
+          "pitch": {
+            "rmse_deg": 5.100832676088378,
+            "mae_deg": 1.8595778553529676,
+            "max_error_deg": 30.34235165225495,
+            "peak_velocity_deg_s": 78.71325597444735,
+            "peak_requested_nm": 0.004238455978160659,
+            "peak_applied_nm": 0.004238455978160659,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": 2.5785689363902884e-05,
+            "rise_s": 1.27,
+            "settling_s": 2.29,
+            "overshoot_percent": 0
+          }
+        },
+        {
+          "case": "D04",
+          "status": "completed",
+          "samples": 1001,
+          "seconds": 0.012595700012752786,
+          "yaw": {
+            "rmse_deg": 7.914991942810503,
+            "mae_deg": 3.5254389726662247,
+            "max_error_deg": 65.0,
+            "peak_velocity_deg_s": 284.1983438954155,
+            "peak_requested_nm": 0.03437425961802832,
+            "peak_applied_nm": 0.03437425961802832,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": 0.01390370434361778,
+            "rise_s": 0.23,
+            "settling_s": 5.35,
+            "overshoot_percent": 16.14238359733222
+          },
+          "pitch": {
+            "rmse_deg": 7.793415888727417,
+            "mae_deg": 4.434378387946985,
+            "max_error_deg": 40.0,
+            "peak_velocity_deg_s": 174.69053672998194,
+            "peak_requested_nm": 0.004935791124639963,
+            "peak_applied_nm": 0.004935791124639963,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": -0.030608158393515272,
+            "rise_s": 0.23,
+            "settling_s": 6.37,
+            "overshoot_percent": 36.16971721309865
+          }
+        }
+      ]
+    },
+    {
+      "wn": 10,
+      "integral": 2.0,
+      "gains": [
+        [
+          0.03,
+          0.004599999999999999,
+          0.06
+        ],
+        [
+          0.006999999999999999,
+          0.0009599999999999999,
+          0.013999999999999999
+        ]
+      ],
+      "score": 0.588539267522431,
+      "results": [
+        {
+          "case": "D01",
+          "status": "completed",
+          "samples": 1001,
+          "seconds": 0.012864100019214675,
+          "yaw": {
+            "rmse_deg": 3.4581297862769236,
+            "mae_deg": 0.8829271523941408,
+            "max_error_deg": 29.999999999999996,
+            "peak_velocity_deg_s": 140.7234726292639,
+            "peak_requested_nm": 0.016022122533307943,
+            "peak_applied_nm": 0.016022122533307943,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": -2.824332557139603e-14,
+            "rise_s": 0.2,
+            "settling_s": 1.36,
+            "overshoot_percent": 25.104949911204866
+          },
+          "pitch": {
+            "rmse_deg": 0.0,
+            "mae_deg": 0.0,
+            "max_error_deg": 0.0,
+            "peak_velocity_deg_s": 0.0,
+            "peak_requested_nm": 0.0,
+            "peak_applied_nm": 0.0,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": null,
+            "rise_s": null,
+            "settling_s": null,
+            "overshoot_percent": null
+          }
+        },
+        {
+          "case": "D02",
+          "status": "completed",
+          "samples": 1001,
+          "seconds": 0.014171299990266562,
+          "yaw": {
+            "rmse_deg": 0.0,
+            "mae_deg": 0.0,
+            "max_error_deg": 0.0,
+            "peak_velocity_deg_s": 0.0,
+            "peak_requested_nm": 0.0,
+            "peak_applied_nm": 0.0,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": null,
+            "rise_s": null,
+            "settling_s": null,
+            "overshoot_percent": null
+          },
+          "pitch": {
+            "rmse_deg": 2.885959747349797,
+            "mae_deg": 0.7369197345559897,
+            "max_error_deg": 25.0,
+            "peak_velocity_deg_s": 117.14469115923403,
+            "peak_requested_nm": 0.0031154127148098777,
+            "peak_applied_nm": 0.0031154127148098777,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": -1.580735676687368e-14,
+            "rise_s": 0.2,
+            "settling_s": 1.35,
+            "overshoot_percent": 25.216946027517295
+          }
+        },
+        {
+          "case": "D03",
+          "status": "completed",
+          "samples": 1001,
+          "seconds": 0.01336250000167638,
+          "yaw": {
+            "rmse_deg": 0.0,
+            "mae_deg": 0.0,
+            "max_error_deg": 0.0,
+            "peak_velocity_deg_s": 0.0,
+            "peak_requested_nm": 0.0,
+            "peak_applied_nm": 0.0,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": null,
+            "rise_s": null,
+            "settling_s": null,
+            "overshoot_percent": null
+          },
+          "pitch": {
+            "rmse_deg": 4.111471997051289,
+            "mae_deg": 1.1930726544169041,
+            "max_error_deg": 27.579068582193127,
+            "peak_velocity_deg_s": 93.95126267550832,
+            "peak_requested_nm": 0.004340480436020648,
+            "peak_applied_nm": 0.004340480436020648,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": -2.2068914768270903e-12,
+            "rise_s": 0.21,
+            "settling_s": 1.26,
+            "overshoot_percent": 15.563717966508129
+          }
+        },
+        {
+          "case": "D04",
+          "status": "completed",
+          "samples": 1001,
+          "seconds": 0.016123499983223155,
+          "yaw": {
+            "rmse_deg": 7.946975620463752,
+            "mae_deg": 3.002180194115084,
+            "max_error_deg": 65.0,
+            "peak_velocity_deg_s": 304.9008573634052,
+            "peak_requested_nm": 0.034714598822167216,
+            "peak_applied_nm": 0.034714598822167216,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": 4.339028341420747e-09,
+            "rise_s": 0.2,
+            "settling_s": 4.56,
+            "overshoot_percent": 25.10494991120482
+          },
+          "pitch": {
+            "rmse_deg": 7.3206042077942195,
+            "mae_deg": 3.514384890468321,
+            "max_error_deg": 40.0,
+            "peak_velocity_deg_s": 187.43150585477443,
+            "peak_requested_nm": 0.004984660343695805,
+            "peak_applied_nm": 0.004984660343695805,
+            "saturation_fraction": 0.0,
+            "saturation_seconds": 0.0,
+            "limit_violation": false,
+            "numerical_failure": false,
+            "steady_error_deg": -9.0520000945174e-09,
+            "rise_s": 0.2,
+            "settling_s": 4.82,
+            "overshoot_percent": 47.23117496579648
+          }
+        }
+      ]
+    }
+  ]
+}

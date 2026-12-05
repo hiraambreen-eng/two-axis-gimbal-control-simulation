@@ -1,0 +1,184 @@
+{
+  "protocol": {
+    "code": {
+      "gimbal.py": "53443629e3b53388e51fc2e753c547e3f42659788abcce93fc28846a2a4f8616",
+      "benchmark.py": "5bfdc32c89019ca7191087d894a6a1ac416620a34ad05dabaa50a7968573c1ea",
+      "design.json": "4cba18d483ed7fb039f1bba8baed37d987dae9bcca98058aa13142be5382a860"
+    },
+    "dev": [
+      {
+        "name": "D01",
+        "yaw": 30,
+        "pitch": 0,
+        "seconds": 10,
+        "offset": 0,
+        "pulse": [
+          0,
+          0
+        ],
+        "inertia": 1,
+        "damping": 1,
+        "sinusoid": false
+      },
+      {
+        "name": "D02",
+        "yaw": 0,
+        "pitch": 25,
+        "seconds": 10,
+        "offset": 0,
+        "pulse": [
+          0,
+          0
+        ],
+        "inertia": 1,
+        "damping": 1,
+        "sinusoid": false
+      },
+      {
+        "name": "D03",
+        "yaw": 0,
+        "pitch": 15,
+        "seconds": 10,
+        "offset": 0.002,
+        "pulse": [
+          0,
+          0
+        ],
+        "inertia": 1,
+        "damping": 1,
+        "sinusoid": false
+      },
+      {
+        "name": "D04",
+        "yaw": 65,
+        "pitch": 40,
+        "seconds": 10,
+        "offset": 0,
+        "pulse": [
+          0.006,
+          -0.003
+        ],
+        "inertia": 1,
+        "damping": 1,
+        "sinusoid": false
+      }
+    ],
+    "test": [
+      {
+        "name": "T01",
+        "yaw": -42,
+        "pitch": 22,
+        "seconds": 10,
+        "offset": 0,
+        "pulse": [
+          0,
+          0
+        ],
+        "inertia": 1,
+        "damping": 1,
+        "sinusoid": false
+      },
+      {
+        "name": "T02",
+        "yaw": 55,
+        "pitch": -35,
+        "seconds": 10,
+        "offset": 0,
+        "pulse": [
+          0,
+          0
+        ],
+        "inertia": 1,
+        "damping": 1,
+        "sinusoid": false
+      },
+      {
+        "name": "T03",
+        "yaw": 25,
+        "pitch": 15,
+        "seconds": 10,
+        "offset": 0,
+        "pulse": [
+          0.025,
+          0.012
+        ],
+        "inertia": 1,
+        "damping": 1,
+        "sinusoid": false
+      },
+      {
+        "name": "T04",
+        "yaw": -20,
+        "pitch": 32,
+        "seconds": 10,
+        "offset": 0.002,
+        "pulse": [
+          0,
+          0
+        ],
+        "inertia": 1,
+        "damping": 1,
+        "sinusoid": false
+      },
+      {
+        "name": "T05",
+        "yaw": 44,
+        "pitch": -28,
+        "seconds": 10,
+        "offset": 0,
+        "pulse": [
+          0,
+          0
+        ],
+        "inertia": 1.4,
+        "damping": 0.65,
+        "sinusoid": false
+      },
+      {
+        "name": "T06",
+        "yaw": 32,
+        "pitch": 24,
+        "seconds": 12,
+        "offset": 0,
+        "pulse": [
+          0,
+          0
+        ],
+        "inertia": 1,
+        "damping": 1,
+        "sinusoid": true
+      }
+    ],
+    "sample_dt": 0.01,
+    "method": "RK4 zero-order hold",
+    "gains": {
+      "PD": [
+        [
+          0.03,
+          0.004599999999999999,
+          0.0
+        ],
+        [
+          0.006999999999999999,
+          0.0009599999999999999,
+          0.0
+        ]
+      ],
+      "PID": [
+        [
+          0.03,
+          0.004599999999999999,
+          0.06
+        ],
+        [
+          0.006999999999999999,
+          0.0009599999999999999,
+          0.013999999999999999
+        ]
+      ]
+    },
+    "objective": "mean RMSE/10 + saturation fraction plus mean step absolute final-second error/5 and settling/10 (10 s if nonsettling)",
+    "seed": null
+  },
+  "sha256": "592b83e3705973673f35fb3687e04b09fd13f8b7c085ed52a20defdca8361211"
+}

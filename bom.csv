@@ -1,0 +1,9 @@
+ID,Item,Count,Status
+B01,Fixed base,1,Concept
+Y01,Yaw platform,1,Concept
+Y02,Crossmember,1,Concept
+U01/U02,Uprights,2,Concept
+C01,Camera envelope,1,Representative
+S01,Yaw shaft interface,1,Unresolved fit
+S02,Pitch shaft interfaces,2,Unresolved fit
+A01/A02,Bearings and actuators,2,Unspecified
