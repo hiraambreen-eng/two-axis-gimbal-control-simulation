@@ -1,7 +1,7 @@
 # Verification report
 
 Python 3.14.4 and Tk 8.6 were used on Windows. No added dependencies.
-18 deterministic tests passed in 0.044 seconds, zero failures and skips.
+In the previously executed regression run, 18 deterministic tests passed in 0.044 seconds, zero failures and skips.
 They cover constant-torque closed-form agreement, zero-state equilibrium,
 kinematic identities, geometry, saturation, anti-windup, metrics, export
 integrity and frozen hashes. Analytical and sampled results are separate

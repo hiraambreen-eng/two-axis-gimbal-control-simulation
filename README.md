@@ -25,5 +25,7 @@ existing output paths. See the benchmark card for the frozen protocol.
 - [Project summary](PROJECT_SUMMARY.md)
 - [Publication checklist](PUBLICATION_CHECKLIST.md)
 
-No third-party packages are required. Original code license and publication
-remain subject to separate approval.
+No third-party packages are required. The [MIT License](LICENSE) covers the original application code.
+The original [mechanical reference SVG](mechanical_reference.svg) illustrates the proposed design.
+The original [T02 trajectory plot](T02_control.svg) depicts synthetic simulation.
+See the [held-out results](heldout.json) and the T03 partial traces for [PD](T03_PD_partial.csv) and [PID](T03_PID_partial.csv).

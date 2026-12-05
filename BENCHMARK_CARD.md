@@ -40,3 +40,9 @@ RK4 substepping from 10 ms to 5 ms with the same 10 ms controller sampling
 gave T03 PID max angle differences of 4.09e-9 rad yaw and 3.34e-8 rad pitch
 over the common observed interval. This is comparison against a finer
 integrator, not hardware validation.
+
+Using the unrounded stored per-scenario metrics, PID reduced mean pitch RMSE
+by 33.718% and T04 pitch RMSE by 70.086%, while mean yaw RMSE increased
+by 0.729%. Percentages computed from the rounded table can differ slightly.
+This synthetic benchmark supplies descriptive results without statistical
+significance or a stability proof.
